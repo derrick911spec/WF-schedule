@@ -1,0 +1,19 @@
+{
+  "name": "Merchant Scheduler (Next.js + Prisma)",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "postCreateCommand": "npm install && npm run prisma:generate && npm run db:migrate && npm run db:seed",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Next.js App", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Prisma.prisma",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  },
+  "remoteUser": "node"
+}
